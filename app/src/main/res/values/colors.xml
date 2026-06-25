@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#1A1A1A</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Primary Brand Colors -->
+    <color name="primary">#1565C0</color>
+    <color name="primary_light">#E3F2FD</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="secondary">#26A69A</color>
+
+    <!-- Neutral Colors -->
+    <color name="background">#F8FAFD</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="divider">#E2E8F0</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="text_muted">#94A3B8</color>
+    
+    <!-- Dashboard Tile Vibrant Gradients (Matched to reference image) -->
+    <color name="tile_attendance_start">#4481EB</color>
+    <color name="tile_attendance_end">#04BEFE</color>
+    
+    <color name="tile_results_start">#9D50BB</color>
+    <color name="tile_results_end">#6E48AA</color>
+    
+    <color name="tile_fees_start">#0BA360</color>
+    <color name="tile_fees_end">#3CBA92</color>
+    
+    <color name="tile_homework_start">#F09819</color>
+    <color name="tile_homework_end">#EDDE5D</color>
+    
+    <color name="tile_students_start">#667EEA</color>
+    <color name="tile_students_end">#764BA2</color>
+    
+    <color name="tile_toppers_start">#FF0844</color>
+    <color name="tile_toppers_end">#FFB199</color>
+
+    <color name="tile_language_start">#3B82F6</color>
+    <color name="tile_language_end">#60A5FA</color>
+
+    <color name="tile_profile_start">#1D4ED8</color>
+    <color name="tile_profile_end">#3B82F6</color>
+
+    <color name="tile_logout_start">#F83600</color>
+    <color name="tile_logout_end">#F9D423</color>
+
+    <!-- Semantic Colors -->
+    <color name="status_success">#10B981</color>
+    <color name="status_success_bg">#D1FAE5</color>
+    <color name="status_error">#EF4444</color>
+    <color name="status_error_bg">#FEE2E2</color>
+    <color name="status_info">#3B82F6</color>
+    <color name="status_info_bg">#DBEAFE</color>
+
+    <color name="gold">#F59E0B</color>
+    <color name="silver">#94A3B8</color>
+    <color name="bronze">#D97706</color>
+
+    <!-- Compatibility Aliases -->
+    <color name="status_present">@color/status_success</color>
+    <color name="status_present_bg">@color/status_success_bg</color>
+    <color name="status_absent">@color/status_error</color>
+    <color name="status_absent_bg">@color/status_error_bg</color>
+    <color name="status_paid">@color/status_success</color>
+    <color name="status_paid_bg">@color/status_success_bg</color>
+    <color name="status_pending">@color/status_error</color>
+    <color name="status_pending_bg">@color/status_error_bg</color>
+</resources>

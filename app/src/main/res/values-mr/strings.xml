@@ -1,0 +1,73 @@
+<resources>
+    <string name="app_name">DigitalTeacher</string>
+    <string name="tagline">शिक्षकांना सक्षम करणे, विद्यार्थ्यांना प्रेरणा देणे</string>
+    
+    <!-- Navigation -->
+    <string name="navigation_drawer_open">नेव्हिगेशन ड्रॉवर उघडा</string>
+    <string name="navigation_drawer_close">नेव्हिगेशन ड्रॉवर बंद करा</string>
+    <string name="nav_dashboard">डॅशबोर्ड</string>
+    <string name="nav_attendance">उपस्थिती</string>
+    <string name="nav_results">निकाल</string>
+    <string name="nav_fees">फी</string>
+    <string name="nav_homework">गृहपाठ</string>
+    <string name="nav_students_list">विद्यार्थ्यांची यादी</string>
+    <string name="nav_toppers">गुणवंत विद्यार्थी</string>
+    <string name="nav_notifications">सूचना</string>
+    <string name="nav_profile">प्रोफाइल</string>
+    <string name="nav_language_settings">भाषा निवड</string>
+    <string name="nav_logout">लॉग आउट</string>
+    
+    <!-- Auth -->
+    <string name="login_title">पुन्हा स्वागत आहे!</string>
+    <string name="email_mobile">ईमेल / मोबाईल नंबर</string>
+    <string name="password">पासवर्ड</string>
+    <string name="remember_me">लक्षात ठेवा</string>
+    <string name="forgot_password">पासवर्ड विसरलात?</string>
+    <string name="login">लॉगिन</string>
+    <string name="no_account">खाते नाही? नवीन तयार करा</string>
+    
+    <string name="register_title">खाते तयार करा</string>
+    <string name="full_name">पूर्ण नाव</string>
+    <string name="mobile_number">मोबाईल नंबर</string>
+    <string name="confirm_password">पासवर्डची पुष्टी करा</string>
+    <string name="register">नोंदणी करा</string>
+    
+    <!-- Language -->
+    <string name="choose_language">भाषा निवडा</string>
+    <string name="english">English (इंग्रजी)</string>
+    <string name="marathi">मराठी</string>
+    
+    <!-- Dashboard -->
+    <string name="welcome">स्वागत आहे,</string>
+    <string name="teacher_name">श्रीमती अनिता शर्मा</string>
+    <string name="school_name">स्प्रिंगफिल्ड पब्लिक स्कूल</string>
+    <string name="class_name">वर्ग: १० वी - ब</string>
+    <string name="teacher_email">anita.sharma@email.com</string>
+    <string name="quick_access">जलद प्रवेश</string>
+
+    <!-- Attendance -->
+    <string name="student_attendance">विद्यार्थी उपस्थिती</string>
+    <string name="search_student">विद्यार्थी शोधा...</string>
+    <string name="present">हजर</string>
+    <string name="absent">गैरहजर</string>
+    <string name="roll_no">हजेरी क्रमांक</string>
+    
+    <!-- Results -->
+    <string name="student_results">विद्यार्थी निकाल</string>
+    <string name="grade">श्रेणी</string>
+    
+    <!-- Fees -->
+    <string name="fees_status">फी स्थिती</string>
+    <string name="paid">भरली</string>
+    <string name="pending">बाकी</string>
+    
+    <!-- Homework -->
+    <string name="homework">गृहपाठ</string>
+    <string name="due_date">तारीख: %s</string>
+    
+    <!-- Students List -->
+    <string name="students_directory">विद्यार्थी सूची</string>
+
+    <!-- Toppers -->
+    <string name="class_toppers">गुणवंत विद्यार्थी</string>
+</resources>

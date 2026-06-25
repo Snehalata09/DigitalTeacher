@@ -1,0 +1,47 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Background Circle -->
+    <path
+        android:pathData="M100,100m-100,0a100,100 0,1 1,200 0a100,100 0,1 1,-200 0"
+        android:fillColor="#E0EAFF"/>
+
+    <!-- Hair (Back) -->
+    <path
+        android:pathData="M60,80 Q60,40 100,40 Q140,40 140,80 L145,130 Q145,150 120,150 L80,150 Q55,150 55,130 Z"
+        android:fillColor="#4A342E"/>
+
+    <!-- Face -->
+    <path
+        android:pathData="M100,140c-22,0 -40,-18 -40,-40s18,-40 40,-40s40,18 40,40s-18,40 -40,40z"
+        android:fillColor="#FFDBAC"/>
+
+    <!-- Hair (Front/Bangs) -->
+    <path
+        android:pathData="M60,80 Q60,50 100,50 Q140,50 140,80 Q120,65 100,70 Q80,65 60,80"
+        android:fillColor="#4A342E"/>
+
+    <!-- Eyes -->
+    <path
+        android:pathData="M85,95m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0"
+        android:fillColor="#333333"/>
+    <path
+        android:pathData="M115,95m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0"
+        android:fillColor="#333333"/>
+
+    <!-- Smile -->
+    <path
+        android:pathData="M85,115 Q100,125 115,115"
+        android:strokeWidth="2"
+        android:strokeColor="#E57373"
+        android:strokeLineCap="round"/>
+
+    <!-- Clothes/Shoulders -->
+    <path
+        android:pathData="M40,180 Q40,150 100,150 Q160,150 160,180 L160,200 L40,200 Z"
+        android:fillColor="#2563EB"/>
+
+</vector>
